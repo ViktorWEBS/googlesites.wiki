@@ -1,3 +1,3 @@
 > Все про Google Sites
 
-* [[Sidebar Menu|_Sidebar]]
+* [[Sidebar Menu|https://github.com/ViktorWEBS/googlesites/wiki/_Sidebar/]]
