@@ -1,2 +1,2 @@
 # MENU
-* [[Вставка коду|Код]]
+* [[Вставка коду|https://github.com/ViktorWEBS/googlesites/wiki/_Sidebar/]]
