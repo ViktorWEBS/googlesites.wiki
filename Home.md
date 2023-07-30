@@ -1,3 +1,3 @@
 > Все про Google Sites
 
-* [[Вставка коду|Код]]
+* [[Sidebar Menu|_Sidebar]]
